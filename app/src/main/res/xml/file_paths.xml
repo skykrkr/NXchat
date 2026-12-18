@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FileProvider 的可见路径：
+  1. cacheDir/camera/：系统相机往这里写原图（拍照前给它授权地址）。用缓存目录而不是 files：
+     拍完没发出去的照片不该长期占用户空间，系统会自己回收。
+  2. 公共下载目录 Download/：接口 26–28 导出的 zip 写在这里，分享时用这里的 external-path 换成 content:// 地址；
+     接口 29+ 走 MediaStore 的 content:// 地址，不经过 FileProvider。
+  其余目录一律不可见。
+-->
+<paths>
+    <cache-path name="camera" path="camera/" />
+    <external-path name="downloads" path="Download/" />
+</paths>

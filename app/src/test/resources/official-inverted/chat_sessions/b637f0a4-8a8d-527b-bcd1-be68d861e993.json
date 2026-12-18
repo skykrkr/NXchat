@@ -1,0 +1,121 @@
+{
+  "id": "b637f0a4-8a8d-527b-bcd1-be68d861e993",
+  "title": "占位title1",
+  "pinned": false,
+  "current_message_id": 6,
+  "inserted_at": "2031-12-05T20:03:08.886Z",
+  "updated_at": "2031-12-06T12:02:53.288Z",
+  "messages": [
+    {
+      "id": 1,
+      "parent_id": null,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": false,
+      "search_enabled": false,
+      "accumulated_token_usage": 1070,
+      "inserted_at": "2031-12-05T20:03:35.893Z",
+      "fragments": [
+        {
+          "type": "REQUEST",
+          "content": "占位content2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "parent_id": 1,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": false,
+      "search_enabled": false,
+      "accumulated_token_usage": 131,
+      "inserted_at": "2031-12-05T20:03:35.886Z",
+      "fragments": [
+        {
+          "type": "RESPONSE",
+          "content": "占位content3"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "parent_id": 2,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": false,
+      "search_enabled": false,
+      "accumulated_token_usage": 1833,
+      "inserted_at": "2031-12-05T20:05:05.724Z",
+      "fragments": [
+        {
+          "type": "REQUEST",
+          "content": "占位content4"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "parent_id": 3,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": false,
+      "search_enabled": false,
+      "accumulated_token_usage": 376,
+      "inserted_at": "2031-12-05T20:05:05.720Z",
+      "fragments": [
+        {
+          "type": "RESPONSE",
+          "content": "占位content5"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "parent_id": 3,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 366,
+      "inserted_at": "2031-12-06T12:02:40.656Z",
+      "fragments": [
+        {
+          "type": "THINK",
+          "content": "占位content6",
+          "elapsed_secs": 2.58
+        },
+        {
+          "type": "RESPONSE",
+          "content": "占位content7"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "parent_id": 3,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 228,
+      "inserted_at": "2031-12-06T12:02:48.049Z",
+      "fragments": [
+        {
+          "type": "THINK",
+          "content": "占位content8",
+          "elapsed_secs": 1.9
+        },
+        {
+          "type": "RESPONSE",
+          "content": "占位content9"
+        },
+        {
+          "type": "CONTENT_RISK",
+          "content": "占位content10",
+          "style": "WARNING"
+        }
+      ]
+    }
+  ]
+}

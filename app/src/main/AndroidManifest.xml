@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!--
+      语音输入：录音（AudioRecord）必需。
+      只声明真正用到的权限：本应用没有通话/外放路由切换，不需要其他音频权限。
+      运行期还要用户在对话框里授权一次，见 InputBar 的 micPermission。
+    -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!--
+      接口 26–28 把导出的 zip 写进手机公共「下载」目录需要写外部存储权限；
+      接口 29+ 走 MediaStore.Downloads，不需要任何存储权限。maxSdkVersion=28 让新系统不声明、安装页不出现多余提示。
+    -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NXchat">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          拍照要交给系统相机去拍，它只能往我们授权的 content:// 地址写文件；
+          接口 26–28 导出到公共下载目录后分享，也要靠 FileProvider 把 Download/ 里的 zip 变成可授权的 content://。
+          所以必须有这个 FileProvider。目录白名单见 res/xml/file_paths.xml（cacheDir/camera/ 与公共下载目录）。
+          注意：不声明 CAMERA 权限——用系统相机拍照不需要它（相机应用自己持有），
+          一旦声明了反而必须拿到授权才能发 ACTION_IMAGE_CAPTURE。
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

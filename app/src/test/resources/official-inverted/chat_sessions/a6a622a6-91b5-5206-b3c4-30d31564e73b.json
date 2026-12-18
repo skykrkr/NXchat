@@ -1,0 +1,47 @@
+{
+  "id": "a6a622a6-91b5-5206-b3c4-30d31564e73b",
+  "title": "占位title1",
+  "pinned": false,
+  "current_message_id": 2,
+  "inserted_at": "2031-11-19T18:43:03.410Z",
+  "updated_at": "2031-11-19T19:43:38.989Z",
+  "messages": [
+    {
+      "id": 1,
+      "parent_id": null,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 663,
+      "inserted_at": "2031-11-19T19:43:38.679Z",
+      "fragments": [
+        {
+          "type": "REQUEST",
+          "content": "占位content2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "parent_id": 1,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 700,
+      "inserted_at": "2031-11-19T19:43:38.672Z",
+      "fragments": [
+        {
+          "type": "THINK",
+          "content": "占位content3",
+          "elapsed_secs": 1.58
+        },
+        {
+          "type": "RESPONSE",
+          "content": "占位content4"
+        }
+      ]
+    }
+  ]
+}

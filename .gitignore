@@ -1,0 +1,17 @@
+# Gradle / Android 构建产物
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+__pycache__/
+# 过程截图与临时脚本（本地临时文件不进仓库）
+*.png
+# 启动图标是随包资源，不受上面的通配忽略影响
+!app/src/main/res/mipmap-*/ic_launcher*.png
+# 公开文档的图标与截图（README 引用）：只放行 docs/images 下的图片
+!docs/images/**/*.png
+!docs/images/**/*.jpg
+!docs/images/**/*.jpeg
+!docs/images/**/*.webp

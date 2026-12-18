@@ -1,0 +1,11 @@
+* text=auto
+# 二进制文件：不做换行符转换，否则 jar 会被改坏
+*.jar binary
+# Gradle wrapper 脚本：换行符固定，跨平台克隆后也能直接跑
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+LICENSE text eol=lf
+THIRD-PARTY-NOTICES.md text eol=lf
+*.kt text eol=lf
+*.kts text eol=lf
+*.md text eol=lf

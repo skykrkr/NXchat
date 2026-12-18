@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a6a622a6-91b5-5206-b3c4-30d31564e73b",
+    "title": "占位标题",
+    "pinned": false,
+    "message_count": 2,
+    "inserted_at": "2031-11-19T18:43:03.410Z",
+    "updated_at": "2031-11-19T19:43:38.989Z"
+  },
+  {
+    "id": "b637f0a4-8a8d-527b-bcd1-be68d861e993",
+    "title": "占位标题",
+    "pinned": false,
+    "message_count": 6,
+    "inserted_at": "2031-12-05T20:03:08.886Z",
+    "updated_at": "2031-12-06T12:02:53.288Z"
+  },
+  {
+    "id": "669b75ff-52cc-5e79-8055-03fd0be875f8",
+    "title": "占位标题",
+    "pinned": false,
+    "message_count": 8,
+    "inserted_at": "2031-11-20T02:15:09.270Z",
+    "updated_at": "2031-12-04T10:43:18.317Z"
+  }
+]

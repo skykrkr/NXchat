@@ -1,0 +1,289 @@
+{
+  "id": "669b75ff-52cc-5e79-8055-03fd0be875f8",
+  "title": "占位title1",
+  "pinned": false,
+  "current_message_id": 8,
+  "inserted_at": "2031-11-20T02:15:09.270Z",
+  "updated_at": "2031-12-04T10:43:18.317Z",
+  "messages": [
+    {
+      "id": 1,
+      "parent_id": null,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 83,
+      "inserted_at": "2031-11-20T02:49:39.875Z",
+      "fragments": [
+        {
+          "type": "FILE",
+          "files": [
+            {
+              "id": "3c333249-5aa4-5dbb-beaa-efe2d6f3a2a2",
+              "file_name": "占位file_name2",
+              "file_size": 55887,
+              "token_usage": 1563,
+              "inserted_at": "2031-11-20T02:49:38.887Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/3c333249-5aa4-5dbb-beaa-efe2d6f3a2a2_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 984
+            },
+            {
+              "id": "69ba8069-662d-571c-9039-793be5dcc90c",
+              "file_name": "占位file_name3",
+              "file_size": 84307,
+              "token_usage": 1240,
+              "inserted_at": "2031-11-20T02:49:38.887Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/69ba8069-662d-571c-9039-793be5dcc90c_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 334
+            },
+            {
+              "id": "b9cbe68d-333f-56c5-bf2b-d4d8ebbc11f2",
+              "file_name": "占位file_name4",
+              "file_size": 31625,
+              "token_usage": 426,
+              "inserted_at": "2031-11-20T02:49:38.887Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/b9cbe68d-333f-56c5-bf2b-d4d8ebbc11f2_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 639
+            },
+            {
+              "id": "5b3db277-a42b-5747-a640-589d0f2c66a2",
+              "file_name": "占位file_name5",
+              "file_size": 31567,
+              "token_usage": 712,
+              "inserted_at": "2031-11-20T02:49:38.887Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/5b3db277-a42b-5747-a640-589d0f2c66a2_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 554
+            },
+            {
+              "id": "6893cbd3-998a-5a41-a689-a857cf841993",
+              "file_name": "占位file_name6",
+              "file_size": 33519,
+              "token_usage": 1933,
+              "inserted_at": "2031-11-20T02:49:38.887Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/6893cbd3-998a-5a41-a689-a857cf841993_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 279,
+              "height": 749
+            }
+          ]
+        },
+        {
+          "type": "REQUEST",
+          "content": "占位content7"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "parent_id": 1,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 1847,
+      "inserted_at": "2031-11-20T02:49:39.869Z",
+      "fragments": [
+        {
+          "type": "THINK",
+          "content": "占位content8",
+          "elapsed_secs": 1.8
+        },
+        {
+          "type": "RESPONSE",
+          "content": "占位content9"
+        },
+        {
+          "type": "CONTENT_RISK",
+          "content": "占位content10",
+          "style": "WARNING"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "parent_id": 2,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 1524,
+      "inserted_at": "2031-12-04T10:42:02.071Z",
+      "fragments": [
+        {
+          "type": "FILE",
+          "files": [
+            {
+              "id": "31d6757e-0b6b-5f18-986e-30c0bf7920cc",
+              "file_name": "占位file_name11",
+              "file_size": 16353,
+              "token_usage": 426,
+              "inserted_at": "2031-12-04T10:42:01.062Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/31d6757e-0b6b-5f18-986e-30c0bf7920cc_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 854
+            },
+            {
+              "id": "af046c0b-af8e-536c-8463-1d7bdcaf3043",
+              "file_name": "占位file_name12",
+              "file_size": 55319,
+              "token_usage": 510,
+              "inserted_at": "2031-12-04T10:42:01.062Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/af046c0b-af8e-536c-8463-1d7bdcaf3043_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 669
+            }
+          ]
+        },
+        {
+          "type": "REQUEST",
+          "content": "占位content13"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "parent_id": 3,
+      "role": "ASSISTANT",
+      "status": "CONTENT_FILTER",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 301,
+      "inserted_at": "2031-12-04T10:42:02.068Z",
+      "fragments": [
+        {
+          "type": "TEMPLATE_RESPONSE",
+          "content": "占位content14"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "parent_id": 2,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 1524,
+      "inserted_at": "2031-12-04T10:42:26.057Z",
+      "fragments": [
+        {
+          "type": "FILE",
+          "files": [
+            {
+              "id": "31d6757e-0b6b-5f18-986e-30c0bf7920cc",
+              "file_name": "占位file_name15",
+              "file_size": 16353,
+              "token_usage": 426,
+              "inserted_at": "2031-12-04T10:42:01.062Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/31d6757e-0b6b-5f18-986e-30c0bf7920cc_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 854
+            },
+            {
+              "id": "af046c0b-af8e-536c-8463-1d7bdcaf3043",
+              "file_name": "占位file_name16",
+              "file_size": 55319,
+              "token_usage": 510,
+              "inserted_at": "2031-12-04T10:42:01.062Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/af046c0b-af8e-536c-8463-1d7bdcaf3043_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 669
+            }
+          ]
+        },
+        {
+          "type": "REQUEST",
+          "content": "占位content17"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "parent_id": 5,
+      "role": "ASSISTANT",
+      "status": "CONTENT_FILTER",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 523,
+      "inserted_at": "2031-12-04T10:42:26.052Z",
+      "fragments": [
+        {
+          "type": "TEMPLATE_RESPONSE",
+          "content": "占位content18"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "parent_id": 2,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 1524,
+      "inserted_at": "2031-12-04T10:42:56.212Z",
+      "fragments": [
+        {
+          "type": "FILE",
+          "files": [
+            {
+              "id": "31d6757e-0b6b-5f18-986e-30c0bf7920cc",
+              "file_name": "占位file_name19",
+              "file_size": 16353,
+              "token_usage": 426,
+              "inserted_at": "2031-12-04T10:42:01.062Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/31d6757e-0b6b-5f18-986e-30c0bf7920cc_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 854
+            },
+            {
+              "id": "af046c0b-af8e-536c-8463-1d7bdcaf3043",
+              "file_name": "占位file_name20",
+              "file_size": 55319,
+              "token_usage": 510,
+              "inserted_at": "2031-12-04T10:42:01.062Z",
+              "export_path": "chat_sessions/669b75ff-52cc-5e79-8055-03fd0be875f8_files/af046c0b-af8e-536c-8463-1d7bdcaf3043_1000000001_2000000001.webp",
+              "is_image": true,
+              "width": 719,
+              "height": 669
+            }
+          ]
+        },
+        {
+          "type": "REQUEST",
+          "content": "占位content21"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "parent_id": 7,
+      "role": "ASSISTANT",
+      "status": "CONTENT_FILTER",
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "accumulated_token_usage": 836,
+      "inserted_at": "2031-12-04T10:42:56.208Z",
+      "fragments": [
+        {
+          "type": "TEMPLATE_RESPONSE",
+          "content": "占位content22"
+        }
+      ]
+    }
+  ]
+}
